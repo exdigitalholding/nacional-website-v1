@@ -51,8 +51,8 @@ export default function Tribo() {
           style={{ fontSize: "clamp(1.3rem, 2.4vw, 1.9rem)", fontWeight: 400 }}
         >
           Se você lê{" "}
-          <span className="italic text-gold">“amanhã eu vejo isso”</span> e sente
-          um nó no estômago, é da casa.
+          <span className="italic text-gold">“amanhã eu vejo isso”</span> e
+          sente um nó no estômago... seja bem vindo você é da casa.
         </p>
 
         <div className="mt-20">

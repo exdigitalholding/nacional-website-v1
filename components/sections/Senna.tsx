@@ -15,7 +15,6 @@ export default function Senna() {
         style={{
           background:
             "radial-gradient(circle, rgba(0,168,89,0.10), transparent 65%)",
-          filter: "blur(80px)",
         }}
       />
 

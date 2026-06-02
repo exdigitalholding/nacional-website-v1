@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/ui/Logo";
+import { waLink, site } from "@/content/sections";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -32,8 +33,14 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-bone transition-colors">
-                  WhatsApp Comercial
+                <a
+                  href={waLink()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-bone transition-colors"
+                >
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#25D366]" />
+                  WhatsApp · {site.whatsappDisplay}
                 </a>
               </li>
             </ul>

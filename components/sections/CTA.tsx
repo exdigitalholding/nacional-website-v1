@@ -2,10 +2,11 @@
 
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
+import WhatsAppButton from "@/components/ui/WhatsAppButton";
 
 export default function CTA() {
   return (
-    <section id="contato" className="relative py-24 md:py-40 overflow-hidden">
+    <section id="cta" className="relative py-24 md:py-40 overflow-hidden">
       {/* big ambient glow behind block */}
       <div
         aria-hidden
@@ -13,7 +14,6 @@ export default function CTA() {
         style={{
           background:
             "radial-gradient(circle, rgba(244,196,48,0.25), rgba(0,168,89,0.08) 50%, transparent 70%)",
-          filter: "blur(100px)",
           opacity: 0.6,
         }}
       />
@@ -63,18 +63,16 @@ export default function CTA() {
 
           <div className="mt-12 flex flex-col items-center gap-6">
             <div className="flex flex-col sm:flex-row items-center gap-4">
+              <WhatsAppButton
+                label="Quero conhecer a Nacional"
+                className="px-7 py-4"
+              />
               <a
                 href="mailto:contato@nacionalsoftware.com.br?subject=Quero%20acelerar"
-                className="btn-brand"
-              >
-                Quero acelerar
-                <ArrowUpRight strokeWidth={2.25} className="h-5 w-5" />
-              </a>
-              <a
-                href="mailto:contato@nacionalsoftware.com.br?subject=Agendar%20conversa"
                 className="inline-flex items-center gap-2 rounded-full border border-[var(--border-glass)] px-7 py-4 font-medium text-bone hover:border-gold hover:text-gold transition-colors"
               >
-                Agendar conversa
+                Falar por e-mail
+                <ArrowUpRight strokeWidth={2.25} className="h-5 w-5" />
               </a>
             </div>
             <div className="font-mono text-[11px] tracking-[0.28em] uppercase text-mute flex items-center gap-3">

@@ -12,7 +12,6 @@ export default function Problema() {
         style={{
           background:
             "radial-gradient(circle, rgba(244,196,48,0.08), transparent 65%)",
-          filter: "blur(80px)",
         }}
       />
 

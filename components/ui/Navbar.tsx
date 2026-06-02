@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import Logo from "@/components/ui/Logo";
+import { waLink } from "@/content/sections";
 
 const LINKS = [
   { href: "/#virada", label: "Como funciona" },
@@ -102,12 +103,15 @@ export default function Navbar() {
               ))}
             </ul>
 
-            <Link
-              href="/#contato"
-              className="hidden md:inline-flex items-center gap-2 rounded-full border border-[var(--border-glass)] px-4 py-2 font-mono text-[11px] uppercase tracking-[0.18em] text-bone hover:border-gold hover:text-gold transition-colors"
+            <a
+              href={waLink()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden md:inline-flex items-center gap-2 rounded-full border border-[#25D366]/50 px-4 py-2 font-mono text-[11px] uppercase tracking-[0.18em] text-bone hover:border-[#25D366] hover:text-[#25D366] transition-colors"
             >
-              Falar com a gente
-            </Link>
+              <span className="h-1.5 w-1.5 rounded-full bg-[#25D366]" />
+              Falar no WhatsApp
+            </a>
 
             <button
               type="button"
@@ -162,15 +166,17 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <Link
-            href="/#contato"
+          <a
+            href={waLink()}
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={() => setOpen(false)}
-            className="mt-6 btn-brand w-full justify-center text-sm"
+            className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-medium text-[#072314] transition-colors hover:bg-[#1ebe5a]"
           >
-            Falar com a gente
-          </Link>
+            Falar no WhatsApp
+          </a>
           <div className="mt-5 font-mono text-[10px] tracking-[0.22em] uppercase text-mute text-center">
-            Resposta em 24h úteis
+            Resposta rápida · 24h úteis
           </div>
         </div>
       </div>

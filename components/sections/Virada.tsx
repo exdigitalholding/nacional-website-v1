@@ -40,7 +40,7 @@ export default function Virada() {
             style={{ fontSize: "clamp(2.25rem, 4.6vw, 4rem)", fontWeight: 500 }}
           >
             Existe um Brasil que{" "}
-            <span className="gradient-text-brand italic">anda</span>.
+            <span className="gradient-text-brand italic">Corre </span>.
           </h2>
         </div>
 

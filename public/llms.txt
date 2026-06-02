@@ -1,0 +1,29 @@
+# Nacional Software House
+
+> Software house brasileira de Curitiba/PR inspirada na precisão e velocidade de Ayrton Senna. Desenvolve sistemas críticos sob medida para os setores de logística, jurídico e saúde — com foco em decisão rápida, execução enxuta e retorno financeiro para o cliente.
+
+## Sobre
+
+A Nacional Software House é parte do hub de inovação Adapta. Combina engenharia de software com visão de negócio: cada produto é avaliado pela capacidade de aumentar receita ou reduzir custo do cliente. Mais de 25 anos de experiência no meio logístico e +7.000 downloads em apps próprios do grupo.
+
+- Localização: Av. República Argentina, 2056 — 13º andar, Água Verde, Curitiba/PR
+- Contato: contato@nacionalsoftware.com.br · WhatsApp (41) 9 9781-9114
+
+## Time
+
+- João Stel — CEO & Fundador (negócios digitais, código com propósito)
+- Mateus Arceno — COO (processos, negócio e pessoas)
+- Gabriel Fernandes — CTO (engenharia, performance e ROI)
+
+## Produtos e cases
+
+- JuridIA — automação jurídica (prazos, processos e petições): https://www.juridia.com.br
+- Health Voice — prontuário por voz e fluxos clínicos: https://healthvoice.com.br
+- TMS Nacional — roteirização, rastreio e operação logística ponta a ponta
+
+## Páginas
+
+- Home: /
+- Cases de sucesso: /cases
+- Logística (30 anos): /logistica
+- Perfis do time: /time/joao-stel, /time/mateus-arceno, /time/gabriel-fernandes
